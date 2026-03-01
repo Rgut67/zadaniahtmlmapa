@@ -1,0 +1,16 @@
+
+<!DOCTYPE html> 
+<html lang="pl-PL"> 
+<html> 
+     <head> 
+             <meta charset="utf-8"> 
+             <title>Gutkowski - plik</title> 
+     </head> 
+
+    <body> 
+	Tutaj będzie ściąganie plików<br>
+	
+	<A href ="instrukcja.zip">k&nbsp;l&nbsp;i&nbsp;k&nbsp; aby ściągnąć plik</A><br>
+	<A HREF="zad1_gutkowski.html"> wróć </A>
+    </body> 
+</html>

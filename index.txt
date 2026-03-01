@@ -1,0 +1,59 @@
+
+<!DOCTYPE html> 
+<html lang="pl-PL"> 
+<head> 
+     <meta charset="utf-8">
+	<title>iframe</title>
+	<meta name="Author" content="Radosław Gutkowski">
+</head> 
+<body> 
+    <table width=65% border="1" align="center"> 
+        <tr> 
+            <td colspan="3"> 
+<iframe scrolling="no" width=100% height=100 name="obszar_logo" src="logo_gutkowski.html" border="0"></iframe> 
+  </td> 
+        </tr> 
+        <tr> 
+      <td width=18% align="center"> 
+		<b>lewe menu</b>
+	<ul>
+         <li><a href="https://www.kuratorium.gda.pl" target="obszar_glowny">Kuratorium</a> 
+    
+         <li><a href="https://zse.gda.pl" target="obszar_glowny">ZSE  Gdańsk</a> 
+	<li><a href="javascript:void(0)" onclick="parent.obszar_glowny.location.href ='https://sudoku.com'; return false">Sudoku</a>
+	<li><a href="https://wikipedia.com" target="obszar_glowny">Wikipedia</a> 
+	</ul>
+      </td> 
+      <td align=center> 
+               <iframe width=650 height=420 name="obszar_glowny" src="glowny_gutkowski.html" border="0"></iframe> 
+                                                      <b>obszar główny</b> 
+  </td>
+      </td> 
+      <td width=18% align="center">
+	  
+ <b>prawe menu</b>
+	    <a href="instrukcja.zip"> 
+            <a href="tabela_gutkowski.html" target="obszar_glowny"> 
+            <a href="formularz_gutkowski.html" target="obszar_glowny"> 
+            <a href="mailto:Radek.gut29@outlook.com"> 
+            <a href=" https://rgut67.github.io/zadaniahtml/" target="obszar_glowny"
+<map id="mapa_gutkowski"> 
+            <area shape="rect" coords="10,10,90,55" href="instrukcja.zip"> 
+            <area shape="rect" coords="10,65,90,110" href="tabela_gutkowski.html" target="obszar_glowny"> 
+            <area shape="circle" coords="51,142,78" href="formularz_gutkowski.html" target="obszar_glowny"> 
+            <area shape="poly" coords="50,188,23,215,77,215" href="mailto:Radek.gut29@outlook.com"> 
+            <area shape="circle" coords="48,260,78" href=" https://rgut67.github.io/zadaniahtml/" target="obszar_glowny"> 
+</map>
+<img src="mapa.gif" alt="tutaj wybieraj linki" usemap="#mapa_gutkowski">
+ </td>
+      
+  </tr> 
+        <tr> 
+           <td colspan="3"> 
+ <iframe scrolling="no" width=100% height=90 name="obszar_stopka" src="stopka_gutkowski.html" border="0"></iframe>  
+ </td> 
+            </td> 
+        </tr> 
+    </table> 
+</body> 
+</html>

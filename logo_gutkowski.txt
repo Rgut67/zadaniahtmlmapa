@@ -1,0 +1,19 @@
+
+<!DOCTYPE html>
+	<html lang="pl-PL">
+	     	<head>
+ 	            <meta charset="utf-8">
+				<meta name="Author" content="Radosław Gutkowski">
+			</head>
+	<body>
+
+
+
+<center>
+<img src="logo_zadanie_15_gutkowski.png" border="1" align="center">
+<p><font face="Times New Roman" color=Blue size=5><b> LOGO</b>-Gutkowski </font><br><br>Gdańsk, 12.01.2026</p>
+
+</center>
+
+	</body></html>
+	

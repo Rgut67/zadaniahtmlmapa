@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <title>Formularz zgłoszeniowy do konkursu</title>
+</head>
+<body>
+  <h1>Formularz zgłoszeniowy do konkursu</h1>
+ 
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Dane osobowe</legend>
+ 
+      <label for="name">Imię i nazwisko: *</label><br>
+      <input type="text" id="name" name="name" required><br><br>
+ 
+      <label for="email">Adres e-mail: *</label><br>
+      <input type="email" id="email" name="email" required><br><br>
+ 
+      <label for="contest-key">Hasło konkursu (podane do zgłoszenia):</label><br>
+      <input type="text" id="contest-key" name="contest_key"><br><br>
+ 
+    </fieldset>
+ 
+    <fieldset>
+      <legend>Czy przeczytałeś zasady konkursu? *</legend>
+      <input type="radio" id="rules-yes" name="rules_read" value="tak">
+      <label for="rules-yes">Tak</label><br>
+      <input type="radio" id="rules-no" name="rules_read" value="nie">
+      <label for="rules-no">Nie</label><br>
+      <input type="radio" id="rules-dontknow" name="rules_read" value="nie_wiem">
+      <label for="rules-dontknow">Nie wiem / nie byłem pewien</label>
+    </fieldset>
+ 
+    <br>
+ 
+    <fieldset>
+      <legend>Hobby / zainteresowania</legend>
+      <label for="hobby">Jeśli tak, wypełnij pole poniżej:</label><br>
+      <textarea id="hobby" name="hobby" rows="4" cols="50" placeholder="Opisz swoje zainteresowania..."></textarea>
+    </fieldset>
+ 
+    <br>
+ 
+    <fieldset>
+      <legend>Miejsce zamieszkania</legend>
+ 
+      <p>Podaj miasto, w którym mieszkasz: *</p>
+      <input type="checkbox" id="miasto-stegna" name="miasto" value="Stegna">
+      <label for="miasto-stegna">Stegna</label>
+ 
+      <input type="checkbox" id="miasto-gdansk" name="miasto" value="Gdansk">
+      <label for="miasto-gdansk">Gdańsk</label>
+ 
+      <input type="checkbox" id="miasto-warszawa" name="miasto" value="Warszawa">
+      <label for="miasto-warszawa">Warszawa</label>
+ 
+      <input type="checkbox" id="miasto-poznan" name="miasto" value="Poznan">
+      <label for="miasto-poznan">Poznań</label>
+ 
+      <br>
+      <label for="miasto-inne">Inne (podaj):</label>
+      <input type="text" id="miasto-inne" name="miasto_inne"><br>
+ 
+    </fieldset>
+ 
+    <br>
+ 
+    <fieldset>
+      <legend>Informacje dodatkowe</legend>
+ 
+      <label for="age">Ile masz lat? *</label><br>
+      <input type="number" id="age" name="age" min="3" max="120"><br><br>
+ 
+      <p>W czym mieszkasz?</p>
+      <input type="checkbox" id="mieszkanie-dom" name="mieszkanie" value="dom_jednorodzinny">
+      <label for="mieszkanie-dom">Dom jednorodzinny</label><br>
+ 
+      <input type="checkbox" id="mieszkanie-blok" name="mieszkanie" value="blok">
+      <label for="mieszkanie-blok">Budynek wielorodzinny / blok</label><br>
+ 
+      <input type="checkbox" id="mieszkanie-inne" name="mieszkanie" value="inne">
+      <label for="mieszkanie-inne">Inne</label>
+      <input type="text" id="mieszkanie-inne-text" name="mieszkanie_inne_text"><br><br>
+ 
+      <p>Czy masz jakąś alergię?</p>
+      <input type="radio" id="alergia-tak" name="alergia" value="tak">
+      <label for="alergia-tak">Tak</label>
+      <input type="radio" id="alergia-nie" name="alergia" value="nie">
+      <label for="alergia-nie">Nie</label>
+      <input type="radio" id="alergia-niewiem" name="alergia" value="nie_wiem">
+      <label for="alergia-niewiem">Nie wiem</label><br>
+ 
+      <label for="alergia-opis">Jeśli tak, napisz jakie:</label><br>
+      <input type="text" id="alergia-opis" name="alergia_opis"><br>
+ 
+      <br>
+ 
+      <p>W jakich przedmiotach jesteś dobry?</p>
+      <input type="checkbox" id="przedmiot-mat" name="przedmioty" value="matematyka">
+      <label for="przedmiot-mat">Matematyka</label><br>
+ 
+      <input type="checkbox" id="przedmiot-ang" name="przedmioty" value="angielski">
+      <label for="przedmiot-ang">J. Angielski</label><br>
+ 
+      <input type="checkbox" id="przedmiot-pol" name="przedmioty" value="polski">
+      <label for="przedmiot-pol">J. Polski</label><br>
+ 
+      <label for="przedmiot-inne">Inne:</label>
+      <input type="text" id="przedmiot-inne" name="przedmiot_inne"><br>
+ 
+    </fieldset>
+ 
+    <br>
+ 
+    <fieldset>
+      <legend>Oświadczenie i podpis</legend>
+      <label for="parent-sign">Podpis rodzica / opiekuna: *</label><br>
+      <input type="text" id="parent-sign" name="parent_sign" required><br>
+    </fieldset>
+ 
+    <br>
+ 
+    <button type="reset">Wyczyść</button>
+    <button type="submit">Wyślij</button>
+ 
+  </form>
+ 
+</body>
+</html>
